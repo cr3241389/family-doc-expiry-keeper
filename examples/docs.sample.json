@@ -1,0 +1,56 @@
+{
+  "today": "2026-11-26",
+  "items": [
+    {
+      "name": "我的居民身份证",
+      "type": "id_card",
+      "expire_date": "2026-12-05",
+      "note": "需要换领，旧证要交回，新证选择邮寄到家"
+    },
+    {
+      "name": "居住证（年度签注）",
+      "type": "residence_permit",
+      "expire_date": "2026-12-20",
+      "note": "地址仍是现在的租房地址，签注前先确认租赁备案没过期"
+    },
+    {
+      "name": "我的驾驶证",
+      "type": "driver_license",
+      "expire_date": "2026-11-30",
+      "note": "还有一条违章没处理，换证前要先处理掉",
+      "process_days": 3
+    },
+    {
+      "name": "孩子的普通护照",
+      "type": "passport",
+      "expire_date": "2027-03-30",
+      "note": "寒假想出境，护照有效期不足 6 个月可能影响入境"
+    },
+    {
+      "name": "现在住的这套房子租约",
+      "type": "lease",
+      "expire_date": "2026-11-20",
+      "note": "已经到期，还没和房东谈续签，要尽快沟通"
+    },
+    {
+      "name": "小学一年级学位申请",
+      "type": "school_apply",
+      "expire_date": "2027-05-15",
+      "note": "按去年经验网上登记只有 7 天，材料以当年公告为准"
+    },
+    {
+      "name": "家用车年检",
+      "type": "vehicle_inspection",
+      "expire_date": "2026-12-28",
+      "note": "六年免检，直接线上申领检验标志"
+    },
+    {
+      "name": "全家体检套餐卡",
+      "type": "other",
+      "expire_date": "2026-12-02",
+      "note": "机构说卡券过期不补，约个周末时间去用掉",
+      "process_days": 2,
+      "materials_extra": "体检卡券号；预约短信；空腹要求确认"
+    }
+  ]
+}
